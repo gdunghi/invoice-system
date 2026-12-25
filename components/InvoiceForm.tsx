@@ -39,7 +39,7 @@ interface InvoiceFormData {
 
 const DEFAULT_COMPANY = {
   company_name: 'บริษัท ทอมแอนด์เฟรนด์เทคโนโลยี จำกัด (สำนักงานใหญ่)',
-  company_address: 'เลขที่ 265 ชั้น 2 ซอยเพชรเกษม 102/3 แขวงบางแคเหนือ เขตบางแค กรุงเทพมหานคร 10160',
+  company_address: '42/182 ซอย เลี่ยงเมืองนนทบุรี 10 ตำบลบางกระสอ อำเภอเมืองนนทบุรี จังหวัดนนทบุรี 11000',
   company_tax_id: '0105559192600',
   company_phone: '08-5492-2469',
   company_website: 'www.tomandfriends.co',
